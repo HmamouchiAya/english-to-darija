@@ -1,0 +1,6 @@
+127.0.0.1 - - [23/Dec/2025:00:23:13 +0100] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [23/Dec/2025:00:26:21 +0100] "POST /english-to-darija/api/translate HTTP/1.1" 200 111
+0:0:0:0:0:0:0:1 - - [23/Dec/2025:00:27:21 +0100] "POST /english-to-darija/api/translate HTTP/1.1" 200 110
+127.0.0.1 - - [23/Dec/2025:00:32:56 +0100] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [23/Dec/2025:00:40:08 +0100] "POST /english-to-darija/api/translate HTTP/1.1" 200 91
+0:0:0:0:0:0:0:1 - - [23/Dec/2025:00:41:17 +0100] "POST /english-to-darija/api/translate HTTP/1.1" 200 111
